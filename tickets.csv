@@ -1,0 +1,25 @@
+ticket,intent
+"I forgot my password, how to reset it?",password_reset
+"I can't log in, my password is incorrect",password_reset
+"How do I reset my password?",password_reset
+"My password is not working",password_reset
+"I cannot sign in because my password is wrong",password_reset
+"Where can I reset my login password?",password_reset
+"How to see leave balance?",check_leave_balance
+"How much leave do I have?",check_leave_balance
+"Where can I check my remaining leave?",check_leave_balance
+"Show my vacation balance",check_leave_balance
+"How many leave days are remaining?",check_leave_balance
+"Where do I see available leave?",check_leave_balance
+"My account is locked",account_locked
+"I entered the password too many times and got locked out",account_locked
+"How can I unlock my account?",account_locked
+"I am locked out of my account",account_locked
+"How do I apply for leave?",request_leave
+"I want to request vacation",request_leave
+"Where can I submit a leave request?",request_leave
+"How do I take a day off?",request_leave
+"Where can I download my payslip?",payslip_access
+"I need my salary slip",payslip_access
+"How do I access my payslip?",payslip_access
+"Where are my monthly payslips?",payslip_access
