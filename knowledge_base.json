@@ -1,0 +1,22 @@
+{
+  "password_reset": {
+    "category": "Authentication",
+    "answer": "Use the 'Forgot Password' option on the login page and follow the password-reset instructions sent to your registered email."
+  },
+  "check_leave_balance": {
+    "category": "Leave Management",
+    "answer": "Open the Leave or HR section of the employee portal to view your remaining leave balance."
+  },
+  "account_locked": {
+    "category": "Authentication",
+    "answer": "Your account may be locked after repeated failed login attempts. Use the account-unlock option or contact IT support if the lockout persists."
+  },
+  "request_leave": {
+    "category": "Leave Management",
+    "answer": "Open the Leave or HR section of the employee portal, choose 'Request Leave', select the dates and submit the request."
+  },
+  "payslip_access": {
+    "category": "Payroll",
+    "answer": "Open the Payroll or Employee Self-Service section of the employee portal to view or download your payslips."
+  }
+}
